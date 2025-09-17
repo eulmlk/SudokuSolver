@@ -1,0 +1,10 @@
+HT
+HT_analysis.txt
+Steps/
+*.svg
+*.bin
+build/
+out.txt
+.vscode/
+Puzzles/
+Papers/
